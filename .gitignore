@@ -1,0 +1,22 @@
+# build artifacts
+apk/build/
+apk/assets/
+apk/res/mipmap-*/
+
+# build inputs that must be regenerated locally
+apk/android.jar
+
+# signing material — never commit
+apk/keystore.jks
+*.jks
+*.keystore
+
+# output
+*.apk
+*.apk.idsig
+
+# os / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+node_modules/
