@@ -6,7 +6,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 APP_ID="com.vanta.punjabweather"
-NAME="PunjabWeather-1.0"
+NAME="WorldWeather-2.0"
 OUT="$(cd .. && pwd)/$NAME.apk"
 KS="keystore.jks"
 KS_PASS="vanta2026"
@@ -28,7 +28,7 @@ aapt2 link \
   --java build/gen \
   --min-sdk-version 24 \
   --target-sdk-version 34 \
-  --version-code 1 --version-name 1.0 \
+  --version-code 2 --version-name 2.0 \
   build/res.zip
 
 echo "[3/7] java"

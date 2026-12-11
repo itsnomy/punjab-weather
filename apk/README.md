@@ -1,6 +1,6 @@
-# Punjab Weather — APK build
+# World Weather — APK build
 
-Native Android shell around `../index.html`. No Gradle, no Android SDK — built entirely
+Native Android shell around `../index.html` (World Weather). No Gradle, no Android SDK — built entirely
 with Termux packages.
 
 ## Toolchain
@@ -30,7 +30,7 @@ Pipeline: `aapt2 compile` → `aapt2 link` → `javac -source 8` → `dx` → `t
 
 ```
 AndroidManifest.xml              package com.vanta.punjabweather, minSdk 24, targetSdk 34
-src/com/vanta/punjabweather/     MainActivity — WebView shell
+src/com.vanta.punjabweather/     MainActivity — WebView shell
 res/values/                      theme (dark status/nav bar), app label
 res/mipmap-*/ic_launcher.png     generated 48 → 192 px
 assets/index.html                the forecast UI (copied on every build)
